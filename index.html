@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101114"><title>CERITA ALUM STR — Digital Store</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">CA</span><span><b>CERITA ALUM STR</b><small>DIGITAL STORE</small></span></a><a class="admin-link" href="/admin.html">Admin</a></header>
+<main class="container">
+<section class="hero"><span class="eyebrow">WELCOME TO OUR DIGITAL STORE</span><h1>Upgrade your<br><em>creative skills.</em></h1><p>Produk digital pilihan untuk perjalanan kreatif dan animasimu.</p><a class="button primary" href="#produk">Jelajahi produk ↘</a><div class="hero-note"><span class="pulse"></span> Pembayaran manual · Produk dikirim setelah diverifikasi admin</div></section>
+<section id="produk" class="products-section"><div class="section-head"><div><span class="eyebrow">KOLEKSI KAMI</span><h2>Produk pilihan</h2></div><span class="muted">02 PRODUK</span></div>
+<div class="product-grid">
+<article class="product-card"><div class="product-art art-member"><span class="art-label">MEMBERSHIP</span><div class="orb">AI</div><span class="art-caption">ANIMATION COMMUNITY</span></div><div class="product-info"><div class="tag">AKSES MEMBER</div><h3>Member Animasi AI</h3><p>Akses grup WhatsApp setelah pembayaran diverifikasi.</p><div class="buy-row"><b>Rp15.000</b><button class="button buy" data-product="member-ai">Beli sekarang ↗</button></div></div></article>
+<article class="product-card"><div class="product-art art-zip"><span class="art-label">DIGITAL DOWNLOAD</span><div class="zip-icon">ZIP</div><span class="art-caption">10 ANIMATION SKILLS</span></div><div class="product-info"><div class="tag">FILE DIGITAL</div><h3>10 Skill Animasi</h3><p>Paket file ZIP berisi 10 Skill Animasi. Link download diberikan setelah pembayaran diverifikasi.</p><div class="buy-row"><b>Rp9.000</b><button class="button buy" data-product="skill-10">Beli sekarang ↗</button></div></div></article>
+</div></section>
+<section class="trust-strip"><div>01 <b>Pilih produk</b></div><div>02 <b>Transfer sesuai nominal</b></div><div>03 <b>Admin verifikasi</b></div></section>
+</main><footer><b>CERITA ALUM STR</b><span>Digital Store © 2026</span><span>Produk digital · Bantuan melalui admin</span></footer>
+<div class="modal-backdrop" id="checkout-modal" hidden><section class="modal"><button class="close" id="close-modal" aria-label="Tutup">×</button><span class="eyebrow">CHECKOUT</span><h2 id="checkout-title">Pesanan kamu</h2><p id="checkout-description" class="muted"></p>
+<form id="checkout-form"><label>Nama pembeli<input name="name" required maxlength="80" placeholder="Nama kamu"></label><label>Email<input name="email" type="email" required maxlength="120" placeholder="email@contoh.com"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" maxlength="20" placeholder="08xxxxxxxxxx"></label>
+<div class="order-total"><span>Total transfer</span><b id="checkout-price">Rp0</b></div>
+<p class="fineprint">Pilih metode pembayaran pada langkah berikutnya. Transfer harus sesuai nominal pesanan. Pesanan baru diproses setelah admin memeriksa pembayaran.</p>
+<button class="button primary full" type="submit">Lanjut pilih pembayaran ↗</button><p id="checkout-message" class="message" role="status"></p></form></section></div>
+<div class="modal-backdrop" id="payment-modal" hidden><section class="modal"><button class="close" id="close-payment" aria-label="Tutup">×</button><span class="eyebrow">PILIH PEMBAYARAN</span><h2>Bayar pesanan</h2><p class="muted" id="payment-summary"></p>
+<div class="payment-choice"><a class="button primary full" href="https://sociabuzz.com/dimgp/tribe" target="_blank" rel="noopener">Bayar melalui Sociabuzz ↗</a><p class="fineprint">Ikuti instruksi pembayaran di Sociabuzz. Pastikan nominal dan status transaksi sesuai pesanan.</p></div>
+<div class="payment-choice"><h3>Transfer DANA</h3><div class="dana-number">083197793219</div><p class="fineprint">Transfer tepat sesuai nominal pesanan. Simpan bukti transfer dan kirimkan ke admin untuk verifikasi.</p><button class="button buy full" id="copy-dana" type="button">Salin nomor DANA</button></div>
+<div class="notice"><b>Perhatian:</b> Jangan transfer nominal berbeda. Jika jumlah yang masuk tidak sama, pesanan ditahan untuk pemeriksaan admin. Tidak ada denda otomatis. Biaya tambahan hanya dapat diberlakukan jika sudah dijelaskan dan disetujui sebelum pembayaran.</div>
+<p id="payment-message" class="message" role="status"></p></section></div>
+<script src="/assets/store.js"></script></body></html>
